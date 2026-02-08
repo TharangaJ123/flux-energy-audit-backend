@@ -16,11 +16,8 @@ app.use(express.json());
 app.use(cors());
 
 // Define Routes
-// app.use('/api/auth', require('./routes/auth.route'));
 
 // Swagger Documentation
-// const { swaggerUi, specs } = require('./config/swagger');
-// app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(specs));
 
 const PORT = process.env.PORT || 5000;
 
